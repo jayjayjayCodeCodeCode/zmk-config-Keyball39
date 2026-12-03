@@ -16,8 +16,16 @@ The default layer keeps ordinary macOS modifiers intact:
 - tap Escape for Escape; hold it for `CMD` with macOS Command held
 - hold Space for `MOUSE`
 - hold the former Command position for `SCROLL` (tap emits Command+Grave for macOS window cycling)
-- Enter remains Enter
-- hold Backspace for `SYM`
+- tap right Enter for Enter, or hold it and use H/J/K/L for left/down/up/right
+- hold right Backspace or chord left Z+X together on the base layer for `SYM`
+
+On `SYM`, the top row types `!@#$%^&*()`. The right home row (H through
+semicolon) types `{}:"?`. The right bottom row (N through slash) types
+less-than, greater-than, grave, backslash, and pipe. A types tilde.
+
+For the right-hand number pad, hold left Space first, then hold V. U/I/O type
+7/8/9, J/K/L type 4/5/6, M/comma/period type 1/2/3, and N types 0. Release
+V and Space to return to typing.
 
 Moving the right-half trackball activates `AUTO_MOUSE` for 700 ms. While it is
 active, J is left click, L is right click, and semicolon is middle click; every
@@ -25,13 +33,12 @@ other position passes through to normal typing. Hold Space for the richer
 `MOUSE` layer with numbers, arrows, page movement, and the same click cluster.
 While holding Space, tap B for a plain Tab or hold G for precision `SNIPE`.
 Hold the Scroll layer-tap key in the former Command position to scroll with the
-ball or access symbols with the opposite hand. The right-hand symbol positions
-mirror `SYM`; comma and period add `{` and `}`, and slash sends `"` directly.
+ball or access symbols with the opposite hand. On Scroll, comma and period add `{` and `}`, and slash sends `"` directly.
 While holding Scroll, left-hand G sends `|` and B sends `\`.
 
 Maintenance actions require deliberate layer-restricted chords: hold Space,
 hold G, and press Q+W together to enter the bootloader; hold Backspace and press
-Q+W together to clear Bluetooth pairings. Bluetooth profile selection remains
+Q+W together to clear the selected Bluetooth pairing. Bluetooth profile selection remains
 on the `SYM` layer. This board has no RGB LEDs, rotary encoder, joystick, or
 touch input, so live agent-status lighting and dial/joystick controls are
 intentionally out of scope for this firmware.
@@ -54,7 +61,7 @@ Command+C, and Command+V.
 | O / P | Command+- / Command++ (zoom out / in) |
 | K / L | Command+{ / Command+} |
 
-All other `CMD` positions are transparent, so the held Command modifier applies
+Enter sends Command+Enter. All other unlisted `CMD` positions are transparent, so the held Command modifier applies
 to their normal base keys. Command+Grave remains available by tapping the
 Scroll layer-tap key in the former Command position.
 
