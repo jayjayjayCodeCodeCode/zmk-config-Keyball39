@@ -96,21 +96,21 @@ layers:
   - {h: '2', s: '$$mdi:bluetooth-connect$$'}
   - {h: '3', s: '$$mdi:bluetooth-connect$$'}
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: '{', s: _}
-  - {t: '}', s: +}
-  - {t: ':', s: '{'}
-  - {t: '"', s: '}'}
-  - {t: '?', s: '"'}
+  - {t: '[', s: '{'}
+  - {t: ']', s: '}'}
+  - {t: \, s: '|'}
+  - {t: '''', s: '"'}
+  - {t: ;, s: ':'}
   - {t: '$$mdi:transfer$$', type: held alternate}
   - {t: '$$mdi:transfer$$', type: held alternate}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: \, type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
-  - <
-  - '>'
-  - {t: '`', s: '~', type: trans}
-  - {t: \, s: '|', type: trans}
-  - '|'
+  - {t: '`', s: '~'}
+  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: ',', s: <, type: trans}
+  - {t: ., s: '>', type: trans}
+  - {t: /, s: '?'}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
