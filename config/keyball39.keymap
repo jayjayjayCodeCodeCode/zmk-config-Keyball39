@@ -162,8 +162,8 @@
             label = "SYM";
             bindings = <
 &kp EXCLAMATION  &kp AT_SIGN   &kp HASH      &kp DOLLAR    &kp PERCENT                  &kp CARET       &kp AMPERSAND  &kp ASTERISK      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS
-&kp TILDE           &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &trans                       &kp LEFT_BRACE       &kp RIGHT_BRACE      &kp COLON  &kp DQT     &kp QUESTION
-&trans           &trans        &trans        &kp NON_US_BACKSLASH        &trans                       &kp LT  &kp GT       &kp GRAVE            &kp BACKSLASH                &kp PIPE
+&kp TILDE        &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2           &trans               &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp BACKSLASH  &kp SQT  &kp SEMI
+&trans           &trans        &trans        &kp NON_US_BACKSLASH   &trans               &kp GRAVE         &trans             &kp COMMA      &kp DOT  &kp SLASH
 &trans           &trans        &trans        &trans        &trans       &trans  &kp ENTER  &trans                                                                 &trans
             >;
         };

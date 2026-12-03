@@ -19,9 +19,10 @@ The default layer keeps ordinary macOS modifiers intact:
 - tap right Enter for Enter, or hold it and use H/J/K/L for left/down/up/right
 - hold right Backspace or chord left Z+X together on the base layer for `SYM`
 
-On `SYM`, the top row types `!@#$%^&*()`. The right home row (H through
-semicolon) types `{}:"?`. The right bottom row (N through slash) types
-less-than, greater-than, grave, backslash, and pipe. A types tilde.
+On `SYM`, the top row types `!@#$%^&*()`. H/J type left/right brackets,
+K types backslash, L types apostrophe, and N types grave. Semicolon, comma,
+period, and slash keep their usual positions. Hold right Shift for the
+standard US shifted character on each key. A also types tilde directly.
 
 For the right-hand number pad, hold left Space first, then hold V. U/I/O type
 7/8/9, J/K/L type 4/5/6, M/comma/period type 1/2/3, and N types 0. Release
