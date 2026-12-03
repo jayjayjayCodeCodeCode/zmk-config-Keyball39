@@ -190,8 +190,8 @@
 <text x="226" y="728" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">BT 1</text>
 <rect x="315" y="694" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="321" y="707" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">F</text>
 <text x="321" y="728" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">BT 2</text>
-<rect x="410" y="694" width="92" height="43" rx="5" fill="#ffffff"/><text x="416" y="707" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">G</text>
-<text x="416" y="728" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="410" y="694" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="416" y="707" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">G</text>
+<text x="416" y="728" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">Left Shift</text>
 <rect x="558" y="694" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="564" y="707" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">H</text>
 <text x="564" y="728" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">[ → {</text>
 <rect x="653" y="694" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="659" y="707" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">J</text>
@@ -402,46 +402,46 @@
 <text x="944" y="1322" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <text x="30" y="1368" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#153f40">5   Scroll</text>
 <text x="30" y="1392" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#153f40">Hold the left Scroll key  ·  move ball to scroll</text>
-<rect x="30" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="36" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Q</text>
-<text x="36" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">!</text>
-<rect x="125" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="131" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">W</text>
-<text x="131" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">@</text>
-<rect x="220" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="226" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">E</text>
-<text x="226" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">#</text>
-<rect x="315" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="321" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">R</text>
-<text x="321" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">$</text>
-<rect x="410" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="416" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">T</text>
-<text x="416" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">%</text>
-<rect x="558" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="564" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Y</text>
-<text x="564" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">^</text>
-<rect x="653" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="659" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">U</text>
-<text x="659" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">&amp;</text>
-<rect x="748" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="754" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">I</text>
-<text x="754" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">*</text>
-<rect x="843" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="849" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">O</text>
-<text x="849" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">(</text>
-<rect x="938" y="1401" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="944" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">P</text>
-<text x="944" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">)</text>
+<rect x="30" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="36" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Q</text>
+<text x="36" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="125" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="131" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">W</text>
+<text x="131" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="220" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="226" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">E</text>
+<text x="226" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="315" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="321" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">R</text>
+<text x="321" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="410" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="416" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">T</text>
+<text x="416" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="558" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="564" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Y</text>
+<text x="564" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="653" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="659" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">U</text>
+<text x="659" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="748" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="754" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">I</text>
+<text x="754" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="843" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="849" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">O</text>
+<text x="849" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="938" y="1401" width="92" height="43" rx="5" fill="#ffffff"/><text x="944" y="1414" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">P</text>
+<text x="944" y="1435" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="30" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="36" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">A</text>
 <text x="36" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
-<rect x="125" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="131" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">S</text>
-<text x="131" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">BT 0</text>
-<rect x="220" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="226" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">D</text>
-<text x="226" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">BT 1</text>
-<rect x="315" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="321" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">F</text>
-<text x="321" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">BT 2</text>
-<rect x="410" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="416" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">G</text>
-<text x="416" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">|</text>
-<rect x="558" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="564" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">H</text>
-<text x="564" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">−</text>
+<rect x="125" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="131" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">S</text>
+<text x="131" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="220" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="226" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">D</text>
+<text x="226" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="315" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="321" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">F</text>
+<text x="321" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="410" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="416" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">G</text>
+<text x="416" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="558" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="564" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">H</text>
+<text x="564" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="653" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="659" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">J</text>
-<text x="659" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">=</text>
-<rect x="748" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="754" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">K</text>
-<text x="754" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">[</text>
+<text x="659" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">J</text>
+<rect x="748" y="1447" width="92" height="43" rx="5" fill="#ffffff"/><text x="754" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">K</text>
+<text x="754" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="843" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="849" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">L</text>
-<text x="849" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">]</text>
+<text x="849" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">L</text>
 <rect x="938" y="1447" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="944" y="1460" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">;</text>
-<text x="944" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">&#x27;</text>
+<text x="944" y="1481" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">;</text>
 <rect x="30" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="36" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Z</text>
 <text x="36" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="125" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="131" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">X</text>
@@ -450,18 +450,18 @@
 <text x="226" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="315" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="321" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">V</text>
 <text x="321" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
-<rect x="410" y="1493" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="416" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">B</text>
-<text x="416" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">\</text>
-<rect x="558" y="1493" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="564" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">N</text>
-<text x="564" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">_</text>
-<rect x="653" y="1493" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="659" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">M</text>
-<text x="659" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">+</text>
-<rect x="748" y="1493" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="754" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">,</text>
-<text x="754" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">{</text>
-<rect x="843" y="1493" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="849" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">.</text>
-<text x="849" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">}</text>
-<rect x="938" y="1493" width="92" height="43" rx="5" fill="#d7e8e1"/><text x="944" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">/</text>
-<text x="944" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">&quot;</text>
+<rect x="410" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="416" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">B</text>
+<text x="416" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="558" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="564" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">N</text>
+<text x="564" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="653" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="659" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">M</text>
+<text x="659" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="748" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="754" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">,</text>
+<text x="754" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="843" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="849" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">.</text>
+<text x="849" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
+<rect x="938" y="1493" width="92" height="43" rx="5" fill="#ffffff"/><text x="944" y="1506" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">/</text>
+<text x="944" y="1527" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="30" y="1539" width="92" height="43" rx="5" fill="#ffffff"/><text x="36" y="1552" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Ctrl</text>
 <text x="36" y="1573" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#153f40">·</text>
 <rect x="125" y="1539" width="92" height="43" rx="5" fill="#ffffff"/><text x="131" y="1552" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#566b65">Scroll</text>

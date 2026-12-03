@@ -21,7 +21,7 @@ The default layer keeps ordinary macOS modifiers intact:
 
 On `SYM`, the top row types `!@#$%^&*()`. H/J type left/right brackets,
 K types backslash, L types apostrophe, and N types grave. Semicolon, comma,
-period, and slash keep their usual positions. Hold right Shift for the
+period, and slash keep their usual positions. Hold G (left Shift) or right Shift for the
 standard US shifted character on each key. A also types tilde directly.
 
 For the right-hand number pad, hold left Space first, then hold V. U/I/O type
@@ -33,9 +33,8 @@ active, J is left click, L is right click, and semicolon is middle click; every
 other position passes through to normal typing. Hold Space for the richer
 `MOUSE` layer with numbers, arrows, page movement, and the same click cluster.
 While holding Space, tap B for a plain Tab or hold G for precision `SNIPE`.
-Hold the Scroll layer-tap key in the former Command position to scroll with the
-ball or access symbols with the opposite hand. On Scroll, comma and period add `{` and `}`, and slash sends `"` directly.
-While holding Scroll, left-hand G sends `|` and B sends `\`.
+Hold the left Scroll key and roll the ball to scroll. The letter and punctuation
+keys type normally while scrolling.
 
 Maintenance actions require deliberate layer-restricted chords: hold Space,
 hold G, and press Q+W together to enter the bootloader; hold Backspace and press
