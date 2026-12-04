@@ -46,20 +46,20 @@ intentionally out of scope for this firmware.
 ### macOS Command layer
 
 Tap Escape normally to send Escape. Hold Escape to activate `CMD` while holding
-macOS Command. Keep Escape held and tap W repeatedly to move forward through
-the macOS application switcher, or Q to move backward; release Escape to select
+macOS Command. Keep Escape held and tap S repeatedly to move forward through
+the macOS application switcher, or A to move backward; release Escape to select
 the application. Left Control and Left Option remain ordinary modifiers, and
 the inner-thumb Command key remains available for shortcuts such as Command+W,
 Command+C, and Command+V.
 
 | Key | Action |
 | --- | --- |
-| W | Tab while Command is held (next application) |
-| Q | Shift+Tab while Command is held (previous application) |
-| E | Arm the one-shot `CODEX` layer |
-| A / S / D / F / G | Command+1 / Command+2 / Command+3 / Command+4 / Command+5 |
+| S | Tab while Command is held (next application) |
+| A | Shift+Tab while Command is held (previous application) |
+| D | Arm the one-shot `CODEX` layer |
+| Q / W / E / R / T | Command+1 / Command+2 / Command+3 / Command+4 / Command+5 |
 | O / P | Command+- / Command++ (zoom out / in) |
-| K / L | Command+{ / Command+} |
+| H / J | Command+{ / Command+} |
 
 Enter sends Command+Enter. All other unlisted `CMD` positions are transparent, so the held Command modifier applies
 to their normal base keys. Command+Grave remains available by tapping the
@@ -68,7 +68,7 @@ Scroll layer-tap key in the former Command position.
 ### Codex and macOS controls layer
 
 The former `FUN` layer is now `CODEX`; F1-F12 are intentionally removed. Enter
-it for one keypress by holding Escape and tapping E. The existing hold route
+it for one keypress by holding Escape and tapping D. The existing hold route
 also works: hold Space for `MOUSE`, then hold Backspace for `CODEX` while tapping
 an action key.
 
